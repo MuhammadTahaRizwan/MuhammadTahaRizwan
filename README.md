@@ -10,7 +10,7 @@
 
 ## About me
 
-I’m a software engineer specialising in backend development, large-scale distributed systems and cloud technologies. I enjoy designing reliable services, solving complex engineering problems and building practical agentic AI applications.
+I am a software engineer specialising in backend development, large scale distributed systems and cloud technologies. I enjoy designing reliable services, solving complex engineering problems and building practical agentic AI applications.
 
 I thrive in collaborative teams and take ownership of delivery. I enjoy coordinating projects, aligning priorities, reviewing code and helping teammates turn ideas into well-executed software.
 
@@ -63,7 +63,5 @@ Add a deployed project URL here when available.
 <div align="center">
 
 Thanks for visiting my profile.
-
-<sub>Brand artwork from [Devicon](https://devicon.dev/). Additional icons from [Font Awesome](https://fontawesome.com/license/free) and [Material Design Icons](https://pictogrammers.com/library/mdi/).</sub>
 
 </div>
