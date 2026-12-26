@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Muhammad Taha Rizwan, software engineer and AI engineer" width="100%" />
+<img src="./profile-banner.svg" alt="Muhammad Taha Rizwan, software engineer and AI engineer" width="100%" />
 
 [LinkedIn](https://linkedin.com/in/taha-rizwan-0617351ab) · [Email](mailto:taharizwan1786@gmail.com)
 
@@ -18,43 +18,43 @@ I thrive in collaborative teams and take ownership of delivery. I enjoy coordina
 
 **Languages**
 
-<img src="./assets/logo-python.svg" alt="Python" width="84" height="84" />
-<img src="./assets/logo-cpp.svg" alt="C++" width="84" height="84" />
-<img src="./assets/logo-sql.svg" alt="SQL" width="84" height="84" />
-<img src="./assets/logo-javascript.svg" alt="JavaScript" width="84" height="84" />
-<img src="./assets/logo-php.svg" alt="PHP" width="84" height="84" />
+<img src="./logo-python.svg" alt="Python" width="84" height="84" />
+<img src="./logo-cpp.svg" alt="C++" width="84" height="84" />
+<img src="./logo-sql.svg" alt="SQL" width="84" height="84" />
+<img src="./logo-javascript.svg" alt="JavaScript" width="84" height="84" />
+<img src="./logo-php.svg" alt="PHP" width="84" height="84" />
 
 **Backend and data**
 
-<img src="./assets/logo-nodejs.svg" alt="Node.js" width="84" height="84" />
-<img src="./assets/logo-express.svg" alt="Express" width="84" height="84" />
-<img src="./assets/logo-postgresql.svg" alt="PostgreSQL" width="84" height="84" />
-<img src="./assets/logo-mongodb.svg" alt="MongoDB" width="84" height="84" />
-<img src="./assets/logo-redis.svg" alt="Redis" width="84" height="84" />
+<img src="./logo-nodejs.svg" alt="Node.js" width="84" height="84" />
+<img src="./logo-express.svg" alt="Express" width="84" height="84" />
+<img src="./logo-postgresql.svg" alt="PostgreSQL" width="84" height="84" />
+<img src="./logo-mongodb.svg" alt="MongoDB" width="84" height="84" />
+<img src="./logo-redis.svg" alt="Redis" width="84" height="84" />
 
 **Frontend and frameworks**
 
-<img src="./assets/logo-react.svg" alt="React" width="84" height="84" />
-<img src="./assets/logo-symfony.svg" alt="Symfony" width="84" height="84" />
-<img src="./assets/logo-twig.svg" alt="Twig" width="84" height="84" />
+<img src="./logo-react.svg" alt="React" width="84" height="84" />
+<img src="./logo-symfony.svg" alt="Symfony" width="84" height="84" />
+<img src="./logo-twig.svg" alt="Twig" width="84" height="84" />
 
 **AI and ML**
 
-<img src="./assets/logo-tensorflow.svg" alt="TensorFlow" width="84" height="84" />
-<img src="./assets/logo-rag.svg" alt="RAG" width="84" height="84" />
-<img src="./assets/logo-nlp.svg" alt="NLP" width="84" height="84" />
-<img src="./assets/logo-huggingface.svg" alt="Hugging Face" width="84" height="84" />
-<img src="./assets/logo-pandas.svg" alt="pandas" width="84" height="84" />
+<img src="./logo-tensorflow.svg" alt="TensorFlow" width="84" height="84" />
+<img src="./logo-rag.svg" alt="RAG" width="84" height="84" />
+<img src="./logo-nlp.svg" alt="NLP" width="84" height="84" />
+<img src="./logo-huggingface.svg" alt="Hugging Face" width="84" height="84" />
+<img src="./logo-pandas.svg" alt="pandas" width="84" height="84" />
 
 **Tools and cloud**
 
-<img src="./assets/logo-git.svg" alt="Git" width="84" height="84" />
-<img src="./assets/logo-github.svg" alt="GitHub" width="84" height="84" />
-<img src="./assets/logo-docker.svg" alt="Docker" width="84" height="84" />
-<img src="./assets/logo-postman.svg" alt="Postman" width="84" height="84" />
-<img src="./assets/logo-jira.svg" alt="Jira" width="84" height="84" />
-<img src="./assets/logo-aws.svg" alt="AWS" width="84" height="84" />
-<img src="./assets/logo-gcp.svg" alt="GCP" width="84" height="84" />
+<img src="./logo-git.svg" alt="Git" width="84" height="84" />
+<img src="./logo-github.svg" alt="GitHub" width="84" height="84" />
+<img src="./logo-docker.svg" alt="Docker" width="84" height="84" />
+<img src="./logo-postman.svg" alt="Postman" width="84" height="84" />
+<img src="./logo-jira.svg" alt="Jira" width="84" height="84" />
+<img src="./logo-aws.svg" alt="AWS" width="84" height="84" />
+<img src="./logo-gcp.svg" alt="GCP" width="84" height="84" />
 
 ## Featured projects
 
