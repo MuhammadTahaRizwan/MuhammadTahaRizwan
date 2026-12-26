@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+<defs><linearGradient id="base-wash"><stop stop-color="#1b1919"/><stop offset=".55" stop-color="#211c1b"/><stop offset="1" stop-color="#30201a"/></linearGradient></defs>
+<rect width="1000" height="300" rx="12" fill="url(#base-wash)"/>
+<defs>
+<clipPath id="ember-frame"><rect width="1000" height="300" rx="12"/></clipPath>
+<radialGradient id="ember-light" cx=".84" cy=".75" r=".72"><stop stop-color="#f45b21" stop-opacity=".48"/><stop offset=".48" stop-color="#b53c18" stop-opacity=".22"/><stop offset="1" stop-color="#1b1919" stop-opacity="0"/></radialGradient>
+<linearGradient id="ember-streak"><stop stop-color="#e84c15" stop-opacity="0"/><stop offset=".58" stop-color="#ff6729" stop-opacity=".38"/><stop offset="1" stop-color="#ffab5b" stop-opacity=".1"/></linearGradient>
+<linearGradient id="ember-ribbon" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#ef4b17" stop-opacity="0"/><stop offset=".55" stop-color="#f15b20" stop-opacity=".32"/><stop offset="1" stop-color="#ff963e" stop-opacity=".48"/></linearGradient>
+</defs>
+<g clip-path="url(#ember-frame)">
+<rect width="1000" height="300" fill="url(#ember-light)"/>
+<path d="M230 300C440 289 582 270 711 214C807 172 857 116 889 56C884 108 860 151 824 181C905 144 951 94 1008 25L1010 300Z" fill="url(#ember-ribbon)"/>
+<path d="M461 300C665 280 778 246 855 197C912 161 962 113 1008 64C985 119 951 158 910 191C954 170 985 151 1012 128L1012 300Z" fill="#e14d19" opacity=".17"/>
+<g fill="url(#ember-streak)">
+<path d="M390 42H958L928 46H390Z M515 59H1000L978 67H515Z M447 79H893L866 82H447Z"/>
+<path d="M322 244H860L832 250H322Z M480 258H968L936 264H480Z M565 279H1000V283H565Z"/>
+</g>
+<g fill="none" stroke="#ff8c42" stroke-width="1.5" opacity=".32">
+<path d="M512 290C683 270 791 225 870 162 M806 210C902 164 956 111 993 59"/>
+</g>
+<g fill="#ff8b42" opacity=".55"><circle cx="940" cy="36" r="2"/><circle cx="970" cy="83" r="2.5"/><circle cx="882" cy="69" r="1.7"/><circle cx="748" cy="235" r="2"/></g>
+</g>
+<rect x="44" y="44" width="26" height="4" rx="2" fill="#ff7839"/>
+<text x="44" y="82" fill="#f5f2ef" font-family="monospace" font-size="14" letter-spacing="2">SOFTWARE ENGINEER / AI ENGINEER</text>
+<text x="40" y="156" fill="#f1e9e2" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="42">Muhammad Taha Rizwan</text>
+<text x="44" y="197" fill="#cbbcb1" font-family="Arial,Helvetica,sans-serif" font-size="20">Building thoughtful software, one commit at a time.</text>
+<path d="M44 243H305" stroke="#5d4539" stroke-width="1"/>
+<text x="44" y="267" fill="#a8988d" font-family="monospace" font-size="13" letter-spacing="1">CODE / FOOTBALL</text>
+<svg x="635" y="18" width="340" height="260" viewBox="0 0 340 260">
+<defs><clipPath id="mascot-ballclip"><circle cx="154" cy="113" r="67"/></clipPath></defs>
+<!-- Headband -->
+<g fill="none" stroke-linecap="round">
+<path d="M80 116V98C80 50 110 29 154 29S228 50 228 98V116" stroke="#d9c3b3" stroke-width="9"/>
+<path d="M80 116V98C80 50 110 29 154 29S228 50 228 98V116" stroke="#202b28" stroke-width="3"/>
+</g>
+<!-- Football panels -->
+<circle cx="154" cy="113" r="67" fill="#e9ded1" stroke="#241c19" stroke-width="3"/>
+<g clip-path="url(#mascot-ballclip)" stroke="#342b28" stroke-width="2.3" stroke-linejoin="round">
+<g fill="#342b28">
+<path d="M154 85L175 101 167 126 141 126 133 101Z"/>
+<path d="M128 48L148 45 160 52 152 65 130 67 119 57Z M202 65L219 83 222 100 207 106 194 91 194 75Z M209 135L219 144 208 164 187 179 181 163 191 145Z M121 155L139 154 150 170 143 185 122 178 111 167Z M88 91L102 81 117 91 115 111 100 121 84 110Z"/>
+</g>
+<g fill="none">
+<path d="M154 85L152 65 M175 101L194 91 M167 126L191 145 M141 126L139 154 M133 101L117 91 M130 67L117 91 M160 52L194 75 M207 106L209 135 M181 163L150 170 M111 167L100 121"/>
+</g></g>
+<!-- Ear cups -->
+<g stroke="#241c19" stroke-width="3">
+<rect x="72" y="94" width="19" height="39" rx="7" fill="#ff7839"/>
+<rect x="217" y="94" width="19" height="39" rx="7" fill="#ff7839"/>
+</g>
+<g stroke="#a35430" stroke-width="2"><path d="M80 103V124 M228 103V124"/></g>
+<!-- Laptop -->
+<path d="M91 150H212Q218 150 217 157L209 216H100L86 157Q84 150 91 150Z" fill="#38302b" stroke="#171311" stroke-width="3"/>
+<path d="M101 216H209L222 223Q222 227 216 227H91Q85 227 85 223Z" fill="#655249" stroke="#171311" stroke-width="3"/>
+<g stroke="#ff7839" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M138 171L128 181 138 191 M169 171L179 181 169 191 M158 168L149 194"/>
+</g>
+<!-- Drink can -->
+<g transform="translate(253 163)">
+<path d="M5 7Q2 11 2 17V54Q2 61 7 63H27Q32 61 32 54V17Q32 11 29 7Z" fill="#19191b" stroke="#8b7466" stroke-width="2.5"/>
+<ellipse cx="17" cy="7" rx="12" ry="4" fill="#dce2d4" stroke="#8b7466" stroke-width="2"/>
+<path d="M19 17L10 34H17L14 47 25 28H19L23 17Z" fill="#ff7839"/>
+<path d="M8 54H26" stroke="#ff7839" stroke-width="2"/>
+</g>
+<path d="M55 229H294" stroke="#806657" stroke-width="2" stroke-linecap="round"/>
+</svg>
+
+</svg>
